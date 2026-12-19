@@ -14,6 +14,13 @@
 
 </div>
 
+> [!WARNING]
+> **This project is archived and no longer works.**
+> As of December 2026, Roblox requires authentication on the presence API that
+> PlayerTracker relied on. Unauthenticated requests now fail with
+> `401 Authentication token is missing`, and there is no supported way for this
+> tool to read presence without credentials. The code is kept here for reference.
+
 ## Overview
 
 PlayerTracker is a Windows CLI tool that lets you track the presence statuses of Roblox players across a customizable list of User IDs. At a glance, you can see who is Offline, Online, or currently Playing, all from your terminal.
@@ -39,26 +46,26 @@ PlayerTracker ships as a standalone `.exe`.
 
 ## Documentation
 
-| | |
-|---|---|
-| [Getting Started](docs/user/getting-started.md) | Installation, first run, and full usage guide |
-| [Configuration](docs/user/configuration.md) | Config file settings and what they control |
-| [Help](docs/user/help.md) | Common issues, error messages, and reset steps |
-| [Setup](docs/dev/setup.md) | Local dev environment and project structure |
-| [Presence Reference](docs/dev/presence-reference.md) | Roblox Presence API details and internal mappings |
-| [Architecture](docs/dev/architecture.md) | System design, data flow, and engineering patterns |
+|                                                      |                                                    |
+| ---------------------------------------------------- | -------------------------------------------------- |
+| [Getting Started](docs/user/getting-started.md)      | Installation, first run, and full usage guide      |
+| [Configuration](docs/user/configuration.md)          | Config file settings and what they control         |
+| [Help](docs/user/help.md)                            | Common issues, error messages, and reset steps     |
+| [Setup](docs/dev/setup.md)                           | Local dev environment and project structure        |
+| [Presence Reference](docs/dev/presence-reference.md) | Roblox Presence API details and internal mappings  |
+| [Architecture](docs/dev/architecture.md)             | System design, data flow, and engineering patterns |
 
 ## Tech Stack
 
-| | |
-|---|---|
-| Language | Python 3.13 |
-| Packaging | PyInstaller |
-| HTTP | requests |
-| Terminal UI | rich, alive-progress |
-| Rate Limiting | diskcache |
-| Type Checking | pyright |
-| Linting | ruff |
+|               |                      |
+| ------------- | -------------------- |
+| Language      | Python 3.13          |
+| Packaging     | PyInstaller          |
+| HTTP          | requests             |
+| Terminal UI   | rich, alive-progress |
+| Rate Limiting | diskcache            |
+| Type Checking | pyright              |
+| Linting       | ruff                 |
 
 ## License
 
